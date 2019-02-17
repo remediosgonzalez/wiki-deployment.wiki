@@ -9,9 +9,6 @@ npm install zeppelin-solidity
 Configuramos el fichero de truffle con nuestras redes:
  ```
 module.exports = {
-  // See <http://truffleframework.com/docs/advanced/configuration>
-  // to customize your Truffle configuration!
- 
   networks: {
     truffle: {
       host: 'localhost',
