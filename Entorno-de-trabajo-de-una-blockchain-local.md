@@ -80,7 +80,7 @@ Arrancar `Truffle`, que instalará toda la configuración base, 3 directorios: `
  ```	
 npm run t init
  ```
-Otra forma de partir de un proyecto es descargando una caja de `Truffle`:
+Otra forma de partir de un proyecto es descargando una caja de `Truffle` si no queremos usar `npm`:
  ```
 mkdir directorioproyecto
 cd directorioproyecto
