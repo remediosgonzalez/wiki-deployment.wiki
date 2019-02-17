@@ -71,12 +71,12 @@ Esto nos crea un fichero `package.json` y lo modificamos para acceder a `truffle
 
 ## Ejecución
 
-La `testnet` al lanzarla se nos montará en el puerto por defecto, el `8545`.
+La `testnet` al lanzarla se montará en el puerto por defecto, el `8545`.
  ```
 npm run testnet
  ```
 
-Arrancamos truffle, que nos instalará toda la configuración base, `contracts`, `migrations` y `test` para empezar a crear contratos:
+Arrancar `Truffle`, que instalará toda la configuración base, 3 directorios: `contracts`, `migrations` y `test`, y un fichero, truffle-config.js, y a partir de aquí ya se puede empezar a crear contratos:
  ```	
 npm run t init
  ```
