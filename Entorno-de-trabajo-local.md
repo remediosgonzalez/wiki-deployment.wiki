@@ -33,11 +33,11 @@ Comprobamos la versión:
  ```
 nvm --version
  ```
-Podemos listar las versiones disponibles para node e indicar una versión de instalación, para este caso usaremos la versión `v8.8.1`.
+Podemos listar las versiones disponibles para node e indicar una versión de instalación, para este caso usaremos la versión `v8.9.4`.
  ```
 nvm ls-remote
-nvm install v8.8.1
-nvm use 8.8.1
+nvm install v8.9.4
+nvm use 8.9.4
 node --version
  ```
 ## Ganache
@@ -58,4 +58,25 @@ npm init
 npm install --save truffle
 npm install --save-dev ganache-cli
  ```
+Esto nos crea un fichero `package.json` y lo modificamos para acceder a `truffle` y `ganache-cli`:
+ ```
+{
+    "scripts": {
+      "t": "truffle",
+      "test": "truffle test",
+      "testnet": "ganache-cli"
+    }
+}
+ ```
 
+## Ejecución
+
+La `testnet` al lanzarla se nos montará en el puerto por defecto, el `8545`.
+ ```
+npm run testnet
+ ```
+
+Arrancamos truffle, que nos instalará toda la configuración base, `contracts`, `migrations` y `test` para empezar a crear contratos:
+ ```	
+npm run t init
+ ```
