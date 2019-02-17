@@ -71,7 +71,7 @@ Esto nos crea un fichero `package.json` y lo modificamos para acceder a `truffle
 
 ## Ejecución
 
-La `testnet` al lanzarla se montará en el puerto por defecto, el `8545`.
+La `testnet` de ganache-cli al lanzarla se montará en el puerto por defecto sobre el `8545`. 
  ```
 npm run testnet
  ```
