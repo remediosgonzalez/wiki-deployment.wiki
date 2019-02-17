@@ -6,3 +6,28 @@ Para esto se va a utilizar la librería de [Open Zeppelin](https://openzeppelin.
  ```
 npm install zeppelin-solidity
  ```
+Configuramos el fichero de truffle con nuestras redes:
+ ```
+module.exports = {
+  // See <http://truffleframework.com/docs/advanced/configuration>
+  // to customize your Truffle configuration!
+ 
+  networks: {
+    truffle: {
+      host: 'localhost',
+      port: 9545,
+      network_id: '*' // Match any network id
+    },
+    ganache: {
+      host: 'localhost',
+      port: 7545,
+      network_id: 5777
+    },
+    development: {
+      host: 'localhost',
+      port: 8545,
+      network_id: '*' // Match any network id
+    },
+  }
+};
+ ```
