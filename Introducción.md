@@ -1,0 +1,1 @@
+Este proyecto permite ser un acercamiento a la tecnología blockchain y, concretamente a la implementación de Smart Contract, donde se irán subiendo pequeños artefactos para poder llevarlos a la testnet de Ethereum.
