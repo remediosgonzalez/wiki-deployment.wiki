@@ -44,3 +44,26 @@
   * truffle migrate --network ganache
   * truffle console --network ganache
 
+## Interactuando con el contrato (ejemplos)
+  * lt = await ListadoTareas.deployed()
+  * lt.address
+  * t  = await lt.tarea(1) 
+  * t[0]
+  * lt.crearTarea(“Esta es otra tarea”)
+  * ListadoTareas.deployed().then(function(lt){ return lt.crearTarea("Tarea 3"); }).then(function(result){ console.log("Tarea creada"+result.tx); }).catch(function(error){ console.error("Se produjo un error"); });
+
+## Cambiando el contrato
+* Generar nueva migración ó
+* truffle migrate --reset --network ganache 
+
+## Front-end: Servidor web
+* servidor web lite-server: 
+  * sudo npm install –g lite-server
+* Implementación del front-end:
+  * bs-config.json
+  * src/index.html
+  * src/app.js
+* Despliegue
+  * npm run dev
+* Conectar metamask con ganache: 
+  * http://localhost:7545
